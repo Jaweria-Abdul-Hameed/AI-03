@@ -2,7 +2,7 @@
 
 **Course / Assignment:** Machine Learning Project · Assignment 03  
 **Research Question:** *Can six ability scores tell a hero from a villain?*  
-**Group Members:** Mohsin Khan (24i-3135) · Jaweria Abdul Hameed (24i-3025)  
+**Group Members:** Mohsin Khan (24i-3135) · Jaweria Abdul Hameed (24i-3025) · Umm-e-Sulaim (24i-3062)  
 **Submission Deadline:** 06 December 2026 at 11:59 PM  
 
 ---

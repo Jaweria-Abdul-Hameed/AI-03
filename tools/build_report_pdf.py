@@ -29,7 +29,7 @@ BUILD_HTML = REPORT_DIR / "_build_report.html"
 
 TITLE = "Superhero Intelligence System"
 SUBTITLE = "Can six ability scores tell a hero from a villain?"
-MEMBERS = [("Mohsin Khan", "24i-3135"), ("Jaweria Abdul Hameed", "24i-3025")]
+MEMBERS = [("Mohsin Khan", "24i-3135"), ("Jaweria Abdul Hameed", "24i-3025"), ("Umm-e-Sulaim", "24i-3062")]
 DEADLINE = "06 December 2026"
 
 BROWSERS = [
@@ -45,7 +45,7 @@ CSS = r"""
   margin: 21mm 17mm 19mm 17mm;
   @top-left   { content: "Superhero Intelligence System — Project Report"; font: 7.6pt "Segoe UI", Arial, sans-serif; color: #6B7686; vertical-align: bottom; padding-bottom: 3mm; border-bottom: 0.5pt solid #D5DBE3; }
   @top-right  { content: "Machine Learning · Assignment 03"; font: 7.6pt "Segoe UI", Arial, sans-serif; color: #6B7686; vertical-align: bottom; padding-bottom: 3mm; border-bottom: 0.5pt solid #D5DBE3; }
-  @bottom-left  { content: "Mohsin Khan (24i-3135) · Jaweria Abdul Hameed (24i-3025)"; font: 7.6pt "Segoe UI", Arial, sans-serif; color: #6B7686; vertical-align: top; padding-top: 3mm; }
+  @bottom-left  { content: "Mohsin Khan (24i-3135) · Jaweria Abdul Hameed (24i-3025) · Umm-e-Sulaim (24i-3062)"; font: 7.6pt "Segoe UI", Arial, sans-serif; color: #6B7686; vertical-align: top; padding-top: 3mm; }
   @bottom-right { content: "Page " counter(page) " of " counter(pages); font: 7.6pt "Segoe UI", Arial, sans-serif; color: #6B7686; vertical-align: top; padding-top: 3mm; }
 }
 @page cover {
